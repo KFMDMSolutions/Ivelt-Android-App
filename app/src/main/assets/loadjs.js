@@ -1,5 +1,8 @@
 
 addJS('cf_hook.js');
+if (!window.__setForumFont) {
+    addJS('forum_font.js');
+}
 addJS('last_quote.js');
 if (!document.documentURI.includes("ucp.php")) {
     addJS('add_button.js');

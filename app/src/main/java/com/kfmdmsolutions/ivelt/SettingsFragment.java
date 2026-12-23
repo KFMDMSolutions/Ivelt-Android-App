@@ -52,6 +52,20 @@ public class SettingsFragment extends PreferenceFragmentCompat {
         }
         Context context = getContext();
 
+        ListPreference fontPreference = findPreference(ForumFont.KEY);
+        if (fontPreference != null && context != null) {
+            ForumFont font = new ForumFont(context);
+            fontPreference.setSummaryProvider(preference -> ForumFont.CUSTOM.equals(font.getChoice())
+                    ? getString(R.string.font_custom_summary, font.getCustomName())
+                    : fontPreference.getEntries()[ForumFont.OLD.equals(font.getChoice()) ? 1 : 0]);
+            fontPreference.setOnPreferenceChangeListener((preference, newValue) -> {
+                if (!ForumFont.CUSTOM.equals(newValue)) return true;
+                // Changes only once a font file was picked, see showFont()
+                ((SettingsActivity) requireActivity()).pickFont();
+                return false;
+            });
+        }
+
         Preference firebasePref = findPreference("firebase");
         if (firebasePref != null) {
             firebasePref.setOnPreferenceChangeListener((preference, newValue) -> {
@@ -101,6 +115,15 @@ public class SettingsFragment extends PreferenceFragmentCompat {
                 return true;
             });
         }
+    }
+
+    /** Shows the font that was just picked. */
+    void showFont() {
+        ListPreference fontPreference = findPreference(ForumFont.KEY);
+        if (fontPreference == null || getContext() == null) return;
+        // Clear it first: picking a second file keeps the same value but changes the name in the summary
+        fontPreference.setValue(null);
+        fontPreference.setValue(ForumFont.CUSTOM);
     }
 
     @Override

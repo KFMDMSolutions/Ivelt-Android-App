@@ -71,6 +71,15 @@
     <string name="hidden_summary">וועל אויס וועלעכע קנעפלעך די ווילסט באהאלטען</string>
 
     <string name="shortcut_label">לאג ארויס</string>
+    <string name="font_title">פאנט</string>
+    <string name="font_custom_summary">דיין אייגענע פאנט: %1$s</string>
+    <string name="font_error">מ\'קען נישט נוצן די פייל אלס פאנט</string>
+    <string name="font_no_picker">די פאון האט נישט קיין עפפ צו אויסקלויבן א פייל</string>
+    <string-array name="font_entries">
+        <item>די פאנט פון די פאון</item>
+        <item>די אלטע פאנט (פון פאר די Samsung אפדעיט)</item>
+        <item>דיין אייגענע פאנט פייל…</item>
+    </string-array>
     <string name="ivelt_settings_title">אייוועלט אנטשעלונגען</string>
     <string name="swipe_settings">סווייפ אנשטעלונגען</string>
     <string name="one_finger_swipe">איין פינגער סווייפ</string>

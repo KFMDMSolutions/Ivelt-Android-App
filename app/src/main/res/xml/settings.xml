@@ -47,6 +47,13 @@
             android:key="default_page"
             android:summary="@string/default_page_summary"
             android:title="@string/default_page_title" />
+        <ListPreference
+            android:defaultValue="phone"
+            android:entries="@array/font_entries"
+            android:entryValues="@array/font_values"
+            android:icon="@drawable/ic_baseline_font_24"
+            android:key="forum_font"
+            android:title="@string/font_title" />
         <MultiSelectListPreference
             android:defaultValue="@array/hidden_default"
             android:entries="@array/hidden_button_entries"

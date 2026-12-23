@@ -81,6 +81,20 @@
     <string name="hidden_title">Hidden Buttons</string>
     <string name="hidden_summary">Choose which buttons should be hidden</string>
     <string name="shortcut_label">Sign Out</string>
+    <string name="font_title">Font</string>
+    <string name="font_custom_summary">Your own font: %1$s</string>
+    <string name="font_error">This file can\'t be used as a font</string>
+    <string name="font_no_picker">This phone has no app to choose a file</string>
+    <string-array name="font_entries">
+        <item>The phone\'s font</item>
+        <item>Old font (from before the Samsung update)</item>
+        <item>Your own font file…</item>
+    </string-array>
+    <string-array name="font_values" translatable="false">
+        <item>phone</item>
+        <item>old</item>
+        <item>custom</item>
+    </string-array>
     <string name="ivelt_settings_title">iVelt Settings</string>
     <string name="swipe_settings">Swipe Settings</string>
     <string name="one_finger_swipe">One Finger Swipe</string>
