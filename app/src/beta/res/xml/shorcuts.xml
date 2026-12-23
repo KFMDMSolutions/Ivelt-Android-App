@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+    <shortcut
+        android:shortcutId="sign_out"
+        android:enabled="true"
+        android:shortcutShortLabel="@string/shortcut_label">
+        <intent
+            android:action="com.kfmdm.ivelt.shortcut.logout"
+            android:targetPackage="com.kfmdmsolutions.ivelt.beta"
+            android:targetClass="com.kfmdmsolutions.ivelt.MainActivity" />
+    </shortcut>
+</shortcuts>
