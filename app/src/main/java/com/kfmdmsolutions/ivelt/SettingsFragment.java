@@ -55,9 +55,15 @@ public class SettingsFragment extends PreferenceFragmentCompat {
         ListPreference fontPreference = findPreference(ForumFont.KEY);
         if (fontPreference != null && context != null) {
             ForumFont font = new ForumFont(context);
-            fontPreference.setSummaryProvider(preference -> ForumFont.CUSTOM.equals(font.getChoice())
-                    ? getString(R.string.font_custom_summary, font.getCustomName())
-                    : fontPreference.getEntries()[ForumFont.OLD.equals(font.getChoice()) ? 1 : 0]);
+            fontPreference.setSummaryProvider(preference -> {
+                String choice = font.getChoice();
+                if (ForumFont.CUSTOM.equals(choice)) {
+                    return getString(R.string.font_custom_summary, font.getCustomName());
+                }
+                int index = fontPreference.findIndexOfValue(choice);
+                CharSequence[] entries = fontPreference.getEntries();
+                return index >= 0 && index < entries.length ? entries[index] : entries[0];
+            });
             fontPreference.setOnPreferenceChangeListener((preference, newValue) -> {
                 if (!ForumFont.CUSTOM.equals(newValue)) return true;
                 // Changes only once a font file was picked, see showFont()
