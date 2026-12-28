@@ -39,6 +39,10 @@ public class IveltWebInterface {
             return null;
         }
     }
+    @JavascriptInterface
+    public String getForumFont() {
+        return new ForumFont(context).getStyleSheetUrl();
+    }
     private int newposts;
     @JavascriptInterface
     public String checkForNewPostsTimes() {

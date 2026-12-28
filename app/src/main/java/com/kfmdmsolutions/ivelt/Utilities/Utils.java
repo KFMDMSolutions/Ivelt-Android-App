@@ -102,9 +102,12 @@ public class Utils {
     }
 
     public static String readTextFile(Context context, int res) throws IOException {
+        return readTextFile(context.getResources().openRawResource(res));
+    }
+
+    public static String readTextFile(InputStream is) throws IOException {
         String string = "";
         StringBuilder stringBuilder = new StringBuilder();
-        InputStream is = context.getResources().openRawResource(res);
         BufferedReader reader = new BufferedReader(new InputStreamReader(is));
         while (true) {
             try {

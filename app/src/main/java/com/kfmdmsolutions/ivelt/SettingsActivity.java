@@ -1,17 +1,30 @@
 package com.kfmdmsolutions.ivelt;
 
+import androidx.activity.result.ActivityResultLauncher;
+import androidx.activity.result.contract.ActivityResultContracts;
 import androidx.appcompat.app.AppCompatActivity;
+import androidx.fragment.app.Fragment;
 import androidx.preference.PreferenceManager;
 
+import android.content.ActivityNotFoundException;
 import android.content.res.Configuration;
 import android.content.res.Resources;
+import android.net.Uri;
 import android.os.Bundle;
 import android.text.TextUtils;
 import android.view.View;
+import android.widget.Toast;
 
+import com.kfmdmsolutions.ivelt.Utilities.Utils;
+
+import java.io.IOException;
 import java.util.Locale;
 
 public class SettingsActivity extends AppCompatActivity {
+
+    // Here and not in the fragment, which is replaced if the phone recreates this screen meanwhile
+    private final ActivityResultLauncher<String[]> fontPicker =
+            registerForActivityResult(new ActivityResultContracts.OpenDocument(), this::importFont);
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
@@ -29,5 +42,36 @@ public class SettingsActivity extends AppCompatActivity {
 
         findViewById(R.id.settingsDone).setOnClickListener((v) -> finish());
         getSupportFragmentManager().beginTransaction().replace(R.id.fragmentView, new SettingsFragment()).commit();
+    }
+
+    void pickFont() {
+        try {
+            // Many file apps don't know font types, so let every file be picked and check it after
+            fontPicker.launch(new String[]{"*/*"});
+        } catch (ActivityNotFoundException e) {
+            Toast.makeText(this, R.string.font_no_picker, Toast.LENGTH_LONG).show();
+        }
+    }
+
+    private void importFont(Uri uri) {
+        if (uri == null) return;
+        Utils.executeAsync(() -> {
+            boolean imported = false;
+            try {
+                new ForumFont(this).importCustom(uri);
+                imported = true;
+            } catch (IOException | RuntimeException e) {
+                android.util.Log.d("ForumFont", "Can't use the picked file", e);
+            }
+            boolean success = imported;
+            runOnUiThread(() -> {
+                if (!success) {
+                    Toast.makeText(this, R.string.font_error, Toast.LENGTH_LONG).show();
+                    return;
+                }
+                Fragment settings = getSupportFragmentManager().findFragmentById(R.id.fragmentView);
+                if (settings instanceof SettingsFragment) ((SettingsFragment) settings).showFont();
+            });
+        });
     }
 }
