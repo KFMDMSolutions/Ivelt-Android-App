@@ -128,7 +128,7 @@ public class Logger {
         }
         try {
             for (File file : files) {
-                fileUris.add(FileProvider.getUriForFile(contextWeakReference.get(), "com.kfmdmsolutions.ivelt.fileprovider", file));
+                fileUris.add(FileProvider.getUriForFile(contextWeakReference.get(), BuildConfig.APPLICATION_ID + ".fileprovider", file));
             }
         }catch (IllegalStateException ise){
             FirebaseCrashlytics.getInstance().log("Unable to email logs");
