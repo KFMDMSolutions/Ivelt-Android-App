@@ -84,10 +84,11 @@
     <string name="font_title">Font</string>
     <string name="font_custom_summary">Your own font: %1$s</string>
     <string name="font_error">This file can\'t be used as a font</string>
+    <string name="font_no_hebrew">This font isn\'t compatible with Hebrew here (no Unicode Hebrew)</string>
     <string name="font_no_picker">This phone has no app to choose a file</string>
     <string-array name="font_entries">
-        <item>The phone\'s font</item>
-        <item>Old font (from before the Samsung update)</item>
+        <item>Phone\'s default font</item>
+        <item>Classic Android (before Android 17 / One UI 9)</item>
         <item>Your own font file…</item>
     </string-array>
     <string-array name="font_values" translatable="false">

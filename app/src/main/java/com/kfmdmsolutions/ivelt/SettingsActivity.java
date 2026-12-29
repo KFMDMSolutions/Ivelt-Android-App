@@ -46,8 +46,12 @@ public class SettingsActivity extends AppCompatActivity {
 
     void pickFont() {
         try {
-            // Many file apps don't know font types, so let every file be picked and check it after
-            fontPicker.launch(new String[]{"*/*"});
+            fontPicker.launch(new String[]{
+                    "font/ttf", "font/otf", "font/woff", "font/woff2", "font/sfnt",
+                    "application/x-font-ttf", "application/x-font-truetype",
+                    "application/font-sfnt", "application/vnd.ms-opentype",
+                    "application/font-woff", "application/font-woff2"
+            });
         } catch (ActivityNotFoundException e) {
             Toast.makeText(this, R.string.font_no_picker, Toast.LENGTH_LONG).show();
         }
@@ -56,17 +60,21 @@ public class SettingsActivity extends AppCompatActivity {
     private void importFont(Uri uri) {
         if (uri == null) return;
         Utils.executeAsync(() -> {
-            boolean imported = false;
+            int errorRes = 0;
             try {
                 new ForumFont(this).importCustom(uri);
-                imported = true;
+            } catch (ForumFont.UnsupportedHebrewFontException e) {
+                android.util.Log.d("ForumFont", "Font has no Unicode Hebrew", e);
+                errorRes = R.string.font_no_hebrew;
             } catch (IOException | RuntimeException e) {
                 android.util.Log.d("ForumFont", "Can't use the picked file", e);
+                errorRes = R.string.font_error;
             }
-            boolean success = imported;
+            int error = errorRes;
             runOnUiThread(() -> {
-                if (!success) {
-                    Toast.makeText(this, R.string.font_error, Toast.LENGTH_LONG).show();
+                if (isFinishing() || isDestroyed()) return;
+                if (error != 0) {
+                    Toast.makeText(this, error, Toast.LENGTH_LONG).show();
                     return;
                 }
                 Fragment settings = getSupportFragmentManager().findFragmentById(R.id.fragmentView);
