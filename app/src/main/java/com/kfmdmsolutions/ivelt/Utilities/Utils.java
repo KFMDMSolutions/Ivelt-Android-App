@@ -122,18 +122,4 @@ public class Utils {
         return stringBuilder.toString();
     }
 
-    @NonNull
-    public static Connection getConnection(String url, String useragent, Context context) {
-        Connection connection = Jsoup.connect(url)
-                .cookieStore(new JsoupCookieStore(context))
-                .header("Connection", "keep-alive")
-                .header("Host", "www.ivelt.com")
-                .ignoreHttpErrors(true)
-                .sslSocketFactory(socketFactory());
-        if (useragent != null && !useragent.isEmpty()) {
-            connection = connection.userAgent(useragent);
-        }
-
-        return connection;
-    }
 }
