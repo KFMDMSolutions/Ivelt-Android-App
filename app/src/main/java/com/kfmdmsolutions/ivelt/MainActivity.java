@@ -252,17 +252,24 @@ public class MainActivity extends AppCompatActivity implements SwipyRefreshLayou
         mywebView = findViewById(R.id.webview);
         mSwipyRefreshLayout = (SwipyRefreshLayout) findViewById(R.id.swipeContainer);
 
-        mSwipyRefreshLayout.setBackgroundColor(
-                ContextCompat.getColor(this, R.color.purple_700));
-        ViewCompat.setOnApplyWindowInsetsListener(mSwipyRefreshLayout, (view, windowInsets) -> {
-            Insets systemBars = windowInsets.getInsets(WindowInsetsCompat.Type.systemBars());
-            view.setPadding(systemBars.left, systemBars.top, systemBars.right, 0);            return windowInsets;
+        View mainRoot = findViewById(R.id.mainRoot);
+        View statusBarSpacer = findViewById(R.id.statusBarSpacer);
+        ViewCompat.setOnApplyWindowInsetsListener(mainRoot, (view, windowInsets) -> {
+            Insets bars = windowInsets.getInsets(
+                    WindowInsetsCompat.Type.systemBars() | WindowInsetsCompat.Type.displayCutout());
+            ViewGroup.LayoutParams lp = statusBarSpacer.getLayoutParams();
+            if (lp.height != bars.top) {
+                lp.height = bars.top;
+                statusBarSpacer.setLayoutParams(lp);
+            }
+            view.setPadding(bars.left, 0, bars.right, bars.bottom);
+            return windowInsets;
         });
-        ViewCompat.requestApplyInsets(mSwipyRefreshLayout);
+        ViewCompat.requestApplyInsets(mainRoot);
         WindowInsetsControllerCompat insetsController =
                 new WindowInsetsControllerCompat(getWindow(), getWindow().getDecorView());
         insetsController.setAppearanceLightStatusBars(false);
-        insetsController.setAppearanceLightNavigationBars(false);
+        insetsController.setAppearanceLightNavigationBars(true);
 
         if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.TIRAMISU) {
             getOnBackInvokedDispatcher().registerOnBackInvokedCallback(

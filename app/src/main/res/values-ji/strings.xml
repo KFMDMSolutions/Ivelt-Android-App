@@ -43,6 +43,7 @@
     <string name="other_settings_title">אנדערע אנשטעלונגען</string>
     <string name="logs_summary">מיר זאמלען נישט קיין לאגס. לאגס וועלן געשיקט ווערן בלויז ווען די דרוקסט שיק לאגס</string>
     <string name="logs_title">שיק לאגס</string>
+    <string name="app_version_title">עפפ ווערסיע</string>
     <string name="default_page_summary">ווען די עפפ עפענט זיך, גיי צו…</string>
     <string name="language_title">שפראך</string>
     <string name="language_summary">טויש די שפראך פון די אנשטעלונגען בלאט</string>
