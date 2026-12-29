@@ -43,6 +43,14 @@ android {
         targetCompatibility = JavaVersion.VERSION_1_8
     }
 
+    bundle {
+        language {
+            // Keep Yiddish (values-ji) in the base APK so the in-app language switcher works on
+            // Google Play installs even when Yiddish is not an Android system language.
+            enableSplit = false
+        }
+    }
+
     dependencies {
 
         implementation "androidx.appcompat:appcompat:1.4.1"

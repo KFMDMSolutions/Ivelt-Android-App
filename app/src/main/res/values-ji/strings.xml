@@ -1,52 +1,52 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string-array name="notification_settings_entries">
-        <item>יעדער מינוט</item>
-        <item>יעדער 5 מינוט</item>
-        <item>יעדער 10 מינוט</item>
-        <item>יעדער 15 מינוט</item>
-        <item>יעדער האלבע שעה</item>
-        <item>יעדער שעה</item>
-        <item>יעדער 2 שעה</item>
-        <item>יעדער 3 שעה</item>
-        <item>יעדער 6 שעה</item>
-        <item>יעדער 12 שעה</item>
-        <item>יעדער טאג</item>
+        <item>יעדע מינוט</item>
+        <item>יעדע 5 מינוט</item>
+        <item>יעדע 10 מינוט</item>
+        <item>יעדע 15 מינוט</item>
+        <item>יעדע האלבע שעה</item>
+        <item>יעדע שעה</item>
+        <item>יעדע 2 שעה</item>
+        <item>יעדע 3 שעה</item>
+        <item>יעדע 6 שעה</item>
+        <item>יעדע 12 שעה</item>
+        <item>יעדן טאג</item>
         <item>קיינמאל</item>
     </string-array>
     <string-array name="post_settings_entries">
-        <item> יעדע 20 סעקונדעס</item>
-        <item> יעדע 40 סעקונדעס</item>
-        <item>יעדער מינוט</item>
-        <item>Never</item>
+        <item>יעדע 20 סעקונדעס</item>
+        <item>יעדע 40 סעקונדעס</item>
+        <item>יעדע מינוט</item>
+        <item>קיינמאל</item>
     </string-array>
-    <string name="open_notification">עפען נאטיפקאציע</string>
-    <string name="when_plugged_in">ווען ס׳איז אריינגעשטעקט…</string>
-    <string name="default_page_title">דיפאולט בלאט</string>
+    <string name="open_notification">עפן נאטיפיקאציע</string>
+    <string name="when_plugged_in">ווען ס׳איז אריינגעפלאגט…</string>
+    <string name="default_page_title">דיפאלט בלאט</string>
     <string-array name="click_settings_entries">
         <item>@string/open_notification</item>
-        <item>עפען הויפט בלאט</item>
+        <item>עפן הויפט בלאט</item>
         <item>מאך צו די נאטיפיקאציע</item>
     </string-array>
     <string name="new_posts">זוך נייע תגובות אין אן אשכול</string>
-    <string name="plugged_in_summary">ווי אפט זאל די עפפ קוקן פאר נאטיפקאציעס ווען די פאון איז אריינגעשטעקט?</string>
+    <string name="plugged_in_summary">ווי אפט זאל די עפפ קוקן פאר נאטיפיקאציעס ווען די פאון איז אריינגעפלאגט?</string>
     <string name="battery_title">ווען אויף בעטערי…</string>
-    <string name="battery_summary">ווי אפט זאל די עפפ קוקן פאר נאטיפיקאציעס ווען די פאון איז אויף בעטטערי?</string>
+    <string name="battery_summary">ווי אפט זאל די עפפ קוקן פאר נאטיפיקאציעס ווען די פאון איז אויף בעטערי?</string>
     <string name="pause_summary">שטעל אפ נאטיפיקאציעס צייטווייליג, דיינע אפדעיט צייטן וועלן ווערן אפגעהיטן.</string>
     <string name="posts_summary">ווי אפט זאל די עפפ זוכן פאר נייע תגובות?</string>
     <string name="pause_title">שטעל אפ נאטיפיקאציעס</string>
     <string name="other_notification_title">אנדערע נאטיפיקאציע אנשטעלונגען</string>
-    <string name="notification_settings_title">נאטיפיקאציע אנטשעלונגען</string>
-    <string name="notification_settings_summary">גיי צו די נאטיפקאציע אנשטעלונגען פון דיין פאון. די וועסט קענען טוישן די אנשטעלונגען פאר די פארשידינע סארט נאטיפיקאציעס</string>
+    <string name="notification_settings_title">נאטיפיקאציע אנשטעלונגען</string>
+    <string name="notification_settings_summary">גיי צו די נאטיפיקאציע אנשטעלונגען פון דיין פאון. דו וועסט קענען טוישן די אנשטעלונגען פאר די פארשידענע סארטן נאטיפיקאציעס</string>
     <string name="tap_title">נאטיפיקאציע דרוק</string>
     <string name="tap_summary">ווען איך דרוק אויף א נאטיפיקאציע…</string>
     <string name="other_settings_title">אנדערע אנשטעלונגען</string>
-    <string name="logs_summary">מיר זאמלען נישט קיין לאגס. לאגס וועלן געשיקט ווערן בלויז ווען די דרוקסט שיק לאגס</string>
+    <string name="logs_summary">מיר זאמלען נישט קיין לאגס. לאגס וועלן געשיקט ווערן בלויז ווען דו דרוקסט שיק לאגס</string>
     <string name="logs_title">שיק לאגס</string>
     <string name="default_page_summary">ווען די עפפ עפענט זיך, גיי צו…</string>
     <string name="language_title">שפראך</string>
     <string name="language_summary">טויש די שפראך פון די אנשטעלונגען בלאט</string>
-    <string name="check_for_notifications">קוק פאר נאטיפקאציעס…</string>
+    <string name="check_for_notifications">קוק פאר נאטיפיקאציעס…</string>
     <string name="app_settings">עפפ אנשטעלונגען</string>
     <string-array name="pages_entries">
         <item>הויפט בלאט</item>
@@ -56,19 +56,19 @@
         <item>אקטיווע אשכולות</item>
         <item>נאטיפיקאציע בלאט</item>
     </string-array>
-    <string name="firebase_title">ערלויב אטאמאישע קראך ריפארטס</string>
-    <string name="firebase_summary"> דאס וועט פארגרינגערען און פארשנעלערן אונזער מעגליכקייט צו פאררעכטן באגס</string>
+    <string name="firebase_title">ערלויב אויטאמאטישע קרעש ריפארטס</string>
+    <string name="firebase_summary">דאס וועט פארגרינגערן און פארשנעלערן אונזער מעגליכקייט צו פאררעכטן באגס</string>
     <string name="crash_collection_dialog_title">קרעש זאמלונג</string>
-    <string name="crash_collection_dialog_message">אנצינדען אוטאמאטישע קרעש ריפארטס? דאס וועט אונז העלפן שנעלער פאררעכטען באגס.</string>
+    <string name="crash_collection_dialog_message">אנצינדן אויטאמאטישע קרעש ריפארטס? דאס וועט אונז העלפן שנעלער פאררעכטן באגס.</string>
     <string name="ok">יא</string>
     <string name="no">ניין</string>
     <string name="error_sending_logs">פעלער שיקן לאגס</string>
-    <string name="logout_title">פערמעק לאג אין דעטאלען</string>
-    <string name="logout_summary">אויב האסטו אפגעהיטן דיינע לאגאין דעטאלען קענסטו עס דא פארמעקן</string>
+    <string name="logout_title">פארמעק לאג-אין דעטאלן</string>
+    <string name="logout_summary">אויב האסטו אפגעהיטן דיינע לאג-אין דעטאלן קענסטו עס דא פארמעקן</string>
     <string name="dismiss">פארמאך</string>
     <string name="mark_read">פארצייכן ווי געליינט</string>
     <string name="hidden_title">באהאלטענע קנעפלעך</string>
-    <string name="hidden_summary">וועל אויס וועלעכע קנעפלעך די ווילסט באהאלטען</string>
+    <string name="hidden_summary">וועל אויס וועלכע קנעפלעך דו ווילסט באהאלטן</string>
 
     <string name="shortcut_label">לאג ארויס</string>
     <string name="font_title">פאנט</string>
@@ -80,7 +80,7 @@
         <item>די אלטע פאנט (פון פאר די Samsung אפדעיט)</item>
         <item>דיין אייגענע פאנט פייל…</item>
     </string-array>
-    <string name="ivelt_settings_title">אייוועלט אנטשעלונגען</string>
+    <string name="ivelt_settings_title">אייוועלט אנשטעלונגען</string>
     <string name="swipe_settings">סווייפ אנשטעלונגען</string>
     <string name="one_finger_swipe">איין פינגער סווייפ</string>
     <string name="one_finger_swipe_summary">ערלויב איין פינגער סווייפ צו גיין פאראויס און צוריקוועגס</string>
@@ -88,22 +88,21 @@
     <string name="two_finger_swipe_summary">ערלויב צוויי פינגער סווייפ צו מישן בלעטער</string>
 
     <string name="app_password_title">עפפ פעסווארד</string>
-    <string name="app_password_summary">שטעל אן א עפפ פעסווארד</string>
+    <string name="app_password_summary">שטעל אָן אן עפפ פעסווארד</string>
 
-    <string name="who_liked_title">וייז ווער עס האט באדאנקט די תגובה</string>
-    <string name="who_liked_summary">א קליינע פייל אויפן דאנק קנעפל ווייזט ווער עס האט באדאנקט די תגובה
-</string>
+    <string name="who_liked_title">ווייז ווער עס האט באדאנקט די תגובה</string>
+    <string name="who_liked_summary">א קליינע פייל אויפן דאנק קנעפל ווייזט ווער עס האט באדאנקט די תגובה</string>
 
     <string-array name="hidden_button_entries">
         <item>פארצייכן אומגעליינט קנעפל</item>
         <item>באריכט קנעפל</item>
-        <item>ציטור קנעפל</item>
+        <item>ציטיר קנעפל</item>
         <item>פארריכט קנעפל</item>
-        <item>ציטור לעצטע קנעפל</item>
-        <item>ציטור אנגעצייכנט</item>
+        <item>ציטיר לעצטע קנעפל</item>
+        <item>ציטיר אנגעצייכנט</item>
         <item>פארמעק קנעפל</item>
         <item>טייל מיט קנעפל</item>
-        <item>ציטיר אין אנדערע אשכול קנעפל</item>
+        <item>ציטיר אין אן אנדערן אשכול קנעפל</item>
         <item>פריוואטע מעסעדזש קנעפל</item>
         <item>דערמאן קנעפל</item>
         <item>פארבינד זיך קנעפל</item>
