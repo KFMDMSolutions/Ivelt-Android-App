@@ -18,7 +18,10 @@ import org.jsoup.nodes.Document;
 import org.jsoup.nodes.Element;
 
 import com.kfmdmsolutions.ivelt.Utilities.Logger;
+
+import java.util.Collections;
 import java.util.HashSet;
+import java.util.Set;
 
 public class IveltWebInterface {
     Context context;
@@ -39,6 +42,20 @@ public class IveltWebInterface {
             return null;
         }
     }
+    @JavascriptInterface
+    public boolean isQuoteSelectionEnabled() {
+        Set<String> hiddenSet = PreferenceManager.getDefaultSharedPreferences(context).getStringSet("hidden_buttons", Collections.emptySet());
+        return !hiddenSet.contains("i.icon.fa-i-cursor.fa-fw");
+    }
+
+    @JavascriptInterface
+    public boolean isWhoLikedEnabled() {
+        return PreferenceManager.getDefaultSharedPreferences(context).getBoolean("who_liked", false);
+
+    }
+
+
+
     @JavascriptInterface
     public String getForumFont() {
         return new ForumFont(context).getStyleSheetUrl();

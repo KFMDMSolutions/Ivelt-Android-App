@@ -1,13 +1,13 @@
-function addStyles(){
+function addStyles(cssAssetFile){
     var link = document.createElement('link');
     link.setAttribute('rel', 'stylesheet');
-    link.setAttribute('href', `https://www.ivelt.com/kfmdm/assets/appcss.css`);
+    link.setAttribute('href', `https://www.ivelt.com/kfmdm/assets/${cssAssetFile}`);
     link.setAttribute('type', 'text/css');
     if (document && document.head){
         document.head.appendChild(link);
     }
 }
-addStyles();
+
 
 function addJS(jsAssetFile){
    var script = document.createElement('script');

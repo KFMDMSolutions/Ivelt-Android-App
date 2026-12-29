@@ -11,3 +11,8 @@ addJS('add_settings_element.js');
 addJS('login.js');
 addJS('bbparser2.js');
 addJS('newResponseNotification.js')
+addJS('quoteSelection.js')
+addJS("whoLiked.js")
+
+addStyles("appcss.css");
+addStyles("whoLiked.css")

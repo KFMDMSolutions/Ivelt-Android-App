@@ -54,6 +54,12 @@
             android:icon="@drawable/ic_baseline_font_24"
             android:key="forum_font"
             android:title="@string/font_title" />
+        <CheckBoxPreference
+            android:key="who_liked"
+            android:title="@string/who_liked_title"
+            android:summary="@string/who_liked_summary"
+            android:defaultValue="true"
+            android:icon="@drawable/ic_baseline_thumb_up_alt_24"/>
         <MultiSelectListPreference
             android:defaultValue="@array/hidden_default"
             android:entries="@array/hidden_button_entries"

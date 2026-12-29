@@ -90,12 +90,17 @@
     <string name="app_password_title">עפפ פעסווארד</string>
     <string name="app_password_summary">שטעל אן א עפפ פעסווארד</string>
 
+    <string name="who_liked_title">וייז ווער עס האט באדאנקט די תגובה</string>
+    <string name="who_liked_summary">א קליינע פייל אויפן דאנק קנעפל ווייזט ווער עס האט באדאנקט די תגובה
+</string>
+
     <string-array name="hidden_button_entries">
         <item>פארצייכן אומגעליינט קנעפל</item>
         <item>באריכט קנעפל</item>
         <item>ציטור קנעפל</item>
         <item>פארריכט קנעפל</item>
         <item>ציטור לעצטע קנעפל</item>
+        <item>ציטור אנגעצייכנט</item>
         <item>פארמעק קנעפל</item>
         <item>טייל מיט קנעפל</item>
         <item>ציטיר אין אנדערע אשכול קנעפל</item>

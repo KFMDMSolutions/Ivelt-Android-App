@@ -105,6 +105,9 @@
     <string name="app_password_title">App Password</string>
     <string name="app_password_summary">Set The App Password</string>
 
+    <string name="who_liked_title">Show who liked the post</string>
+    <string name="who_liked_summary">A small arrow on the liked button shows who thanked the post</string>
+
     <string-array name="click_settings_values">
         <item>Open Notification</item>
         <item>Open Main Page</item>
@@ -155,6 +158,7 @@
         <item>Quote Button</item>
         <item>Fix Button</item>
         <item>Quote Last Button</item>
+        <item>Quote Selection</item>
         <item>Delete Button</item>
         <item>Share Button</item>
         <item>Copy to iVelt</item>
@@ -168,6 +172,7 @@
         <item>i.icon.fa-quote-left.fa-fw</item>
         <item>i.icon.fa-pencil.fa-fw</item>
         <item>i.icon.fa-quote-left.last.fa-fw</item>
+        <item>i.icon.fa-i-cursor.fa-fw</item>
         <item>i.icon.fa-times.fa-fw</item>
         <item>i.icon.fa-share-alt.fa-fw</item>
         <item>i.icon.fa-copy.fa-fw</item>
