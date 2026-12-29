@@ -115,6 +115,10 @@ public class SettingsFragment extends PreferenceFragmentCompat {
                 return true;
             });
         }
+        Preference versionPreference = findPreference("app_version");
+        if (versionPreference != null) {
+            versionPreference.setSummary(BuildConfig.VERSION_NAME + " (" + BuildConfig.VERSION_CODE + ")");
+        }
     }
 
     /** Shows the font that was just picked. */

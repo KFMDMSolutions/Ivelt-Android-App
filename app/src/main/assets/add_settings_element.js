@@ -25,11 +25,19 @@ function addSettings(){
 }
 
 function addCopyright(){
-    let span = document.createElement("span")
-    span.innerText = "App by KF MDM v" + android.getVersionString();
-    let copyright = document.querySelectorAll('.copyright').item(0);
+    if (document.getElementById('app-version-footer')) {
+        return;
+    }
+    let copyright = document.querySelector('#page-footer .copyright');
+    if (!copyright) {
+        let all = document.querySelectorAll('.copyright');
+        copyright = all.length ? all[all.length - 1] : null;
+    }
     if (copyright){
-        copyright.appendChild(span);
+        let div = document.createElement('div');
+        div.id = 'app-version-footer';
+        div.innerText = 'App by KF MDM v' + android.getVersionString();
+        copyright.appendChild(div);
     }
 }
 

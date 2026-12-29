@@ -3,6 +3,10 @@ package com.kfmdmsolutions.ivelt;
 import androidx.activity.result.ActivityResultLauncher;
 import androidx.activity.result.contract.ActivityResultContracts;
 import androidx.appcompat.app.AppCompatActivity;
+import androidx.core.graphics.Insets;
+import androidx.core.view.ViewCompat;
+import androidx.core.view.WindowInsetsCompat;
+import androidx.core.view.WindowInsetsControllerCompat;
 import androidx.fragment.app.Fragment;
 import androidx.preference.PreferenceManager;
 
@@ -13,6 +17,7 @@ import android.net.Uri;
 import android.os.Bundle;
 import android.text.TextUtils;
 import android.view.View;
+import android.view.ViewGroup;
 import android.widget.Toast;
 
 import com.kfmdmsolutions.ivelt.Utilities.Utils;
@@ -39,6 +44,25 @@ public class SettingsActivity extends AppCompatActivity {
         android.util.Log.d("LOCOLOC", "YI locale direction " + TextUtils.getLayoutDirectionFromLocale(new Locale("ji")));
         getWindow().getDecorView().setLayoutDirection(View.LAYOUT_DIRECTION_RTL);
         resources.updateConfiguration(configuration, resources.getDisplayMetrics());
+
+        View settingsRoot = findViewById(R.id.settingsRoot);
+        View statusBarSpacer = findViewById(R.id.statusBarSpacer);
+        ViewCompat.setOnApplyWindowInsetsListener(settingsRoot, (view, windowInsets) -> {
+            Insets bars = windowInsets.getInsets(
+                    WindowInsetsCompat.Type.systemBars() | WindowInsetsCompat.Type.displayCutout());
+            ViewGroup.LayoutParams lp = statusBarSpacer.getLayoutParams();
+            if (lp.height != bars.top) {
+                lp.height = bars.top;
+                statusBarSpacer.setLayoutParams(lp);
+            }
+            view.setPadding(bars.left, 0, bars.right, bars.bottom);
+            return windowInsets;
+        });
+        ViewCompat.requestApplyInsets(settingsRoot);
+        WindowInsetsControllerCompat insetsController =
+                new WindowInsetsControllerCompat(getWindow(), getWindow().getDecorView());
+        insetsController.setAppearanceLightStatusBars(false);
+        insetsController.setAppearanceLightNavigationBars(true);
 
         findViewById(R.id.settingsDone).setOnClickListener((v) -> finish());
         getSupportFragmentManager().beginTransaction().replace(R.id.fragmentView, new SettingsFragment()).commit();

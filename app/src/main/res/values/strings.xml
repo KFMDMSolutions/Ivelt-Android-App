@@ -62,6 +62,7 @@
     <string name="other_settings_title">Other Settings</string>
     <string name="logs_summary">We do not collect logs. Logs will be sent only when you click on share logs.</string>
     <string name="logs_title">Share Logs</string>
+    <string name="app_version_title">App Version</string>
     <string name="default_page_summary">When the app opens, go to…</string>
     <string name="language_title">Language</string>
     <string name="language_summary">The language for the settings page.</string>

@@ -147,6 +147,11 @@
             android:key="Logs"
             android:summary="@string/logs_summary"
             android:title="@string/logs_title" />
+        <Preference
+            android:icon="@drawable/ic_baseline_info_24"
+            android:key="app_version"
+            android:selectable="false"
+            android:title="@string/app_version_title" />
 
     </PreferenceCategory>
 
